@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: stock-prediction-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/stock_prediction
+    username: postgres
+    password: 2308
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+angle-one:
+  api-key: ${ANGLE_ONE_API_KEY}
+  client-code: ${ANGLE_ONE_CLIENT_CODE}
+  pin: ${ANGLE_ONE_PIN}
+  totp-secret: ${ANGLE_ONE_TOTP_SECRET}
+  local-ip: ${ANGLE_ONE_LOCAL_IP}
+  public-ip: ${ANGLE_ONE_PUBLIC_IP}
